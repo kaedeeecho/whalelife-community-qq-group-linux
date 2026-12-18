@@ -1,0 +1,34 @@
+{
+  "version": "0.7.1",
+  "mode": "external",
+  "files": [
+    {
+      "sha256": "c4f55210bfc2bb29d59f39981bebfc6bf8cb8e5a5eda705462ec60cc9ef17709",
+      "path": "index.ts"
+    },
+    {
+      "sha256": "d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee",
+      "path": "LICENSE"
+    },
+    {
+      "sha256": "b2aa304bb39dd49e60b509b44206913cc71144f7b9b88ee8d467e8a743130a49",
+      "path": "LICENSE-ADDITIONAL"
+    },
+    {
+      "sha256": "a2bf6d63a749437e3f2c24ed2839b28c54254e96277095f7edba7aefd11ded9d",
+      "path": "NOTICE.md"
+    },
+    {
+      "sha256": "503aed6c791cc382e282e35b2d614598094b69d3d9ee3422fbd2bb47db64ed33",
+      "path": "plugin.yaml"
+    },
+    {
+      "sha256": "0874781041093d5137a9c45110236a4084c4080167516410dd855482e844a1a3",
+      "path": "README.md"
+    },
+    {
+      "sha256": "e4e07f68870e07f273b1b7de7f5cd391d2afba4a1b041d43328e2fce1b66759d",
+      "path": "THIRD_PARTY_NOTICES.md"
+    }
+  ]
+}
